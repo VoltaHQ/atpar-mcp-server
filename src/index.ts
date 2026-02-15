@@ -6,7 +6,7 @@ import { createServer } from "./server.js";
 
 const apiKey = process.env.VT_API_KEY;
 const apiSecret = process.env.VT_API_SECRET;
-const apiURL = process.env.VT_API_URL ?? "https://app.volta.co";
+const apiURL = process.env.VT_API_URL ?? "https://api.solidusx.io";
 
 if (!apiKey || !apiSecret) {
   console.error("error: VT_API_KEY and VT_API_SECRET are required");

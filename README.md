@@ -54,7 +54,7 @@ Add to your Claude Desktop config (`~/Library/Application Support/Claude/claude_
 |----------|----------|-------------|
 | `VT_API_KEY` | Yes | API key (e.g. `vtk_...`) |
 | `VT_API_SECRET` | Yes | Base64-encoded API secret |
-| `VT_API_URL` | No | Base URL (defaults to `https://app.volta.co`) |
+| `VT_API_URL` | No | Base URL (defaults to `https://api.solidusx.io`). Use `https://api.demo.solidusx.io` for demo. |
 
 ## Tools (16)
 
